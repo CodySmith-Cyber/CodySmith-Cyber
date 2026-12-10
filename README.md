@@ -3,7 +3,7 @@
 **CompTIA A+ Certified IT Professional | U.S. Navy Veteran | Cybersecurity Student**
 Active U.S. DoD **Secret security clearance** (valid through June 2028)
 
-I'm transitioning into IT and cybersecurity after eight years in the U.S. Navy (Seabees, Construction Mechanic Second Class) and current work in equipment rental operations and customer support. I study cybersecurity at the **University of Maryland Global Campus (UMGC)** and I'm targeting **IT help desk / technical support** roles as my on-ramp, with a long-term focus on **cybersecurity analysis and GRC**.
+I'm transitioning into IT and cybersecurity after eight years in the U.S. Navy (Seabees, Construction Mechanic Second Class) and current work in equipment rental operations and customer support. I study cybersecurity at the **University of Maryland Global Campus (UMGC)** and I'm targeting **IT help desk / technical support** roles as my on-ramp, with a long-term focus on **identity and access management (IAM)** — how organizations control who gets access to what, and prove it.
 
 ## Featured Projects
 
