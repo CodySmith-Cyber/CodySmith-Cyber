@@ -9,6 +9,7 @@ I'm transitioning into IT and cybersecurity after eight years in the U.S. Navy (
 
 | Project | What it shows |
 |---|---|
+| [IAM Identity Lab](https://github.com/CodySmith-Cyber/iam-identity-lab) | Guided Microsoft Entra ID lab build: identity lifecycle (joiner/mover/leaver), RBAC, MFA and Conditional Access design, access reviews, break-glass controls, and audit-log review |
 | [Home Network Security Lab](https://github.com/CodySmith-Cyber/home-network-security-lab) | Ubuntu Server + Docker home lab: AdGuard Home DNS filtering, Suricata IDS (detect-only), WireGuard VPN — documented like a small security program |
 | [Help Desk Troubleshooting Labs](https://github.com/CodySmith-Cyber/help-desk-troubleshooting-labs) | Structured Tier 1 troubleshooting write-ups: triage, diagnosis, verification, escalation, and documentation |
 | [Cybersecurity GRC Portfolio](https://github.com/CodySmith-Cyber/cybersecurity-grc-portfolio) | Sample risk register, asset inventory, incident response plan, access control policy, and NIST CSF 2.0 control mapping |
@@ -18,6 +19,7 @@ I'm transitioning into IT and cybersecurity after eight years in the U.S. Navy (
 - **Operating Systems:** Windows, Ubuntu Server, Linux
 - **Networking:** DNS, VPN (WireGuard), networking fundamentals
 - **Security:** Suricata IDS, AdGuard Home, DNS filtering, log review
+- **Identity & Access Management:** Microsoft Entra ID lab work — RBAC, identity lifecycle, MFA/Conditional Access design, access reviews
 - **Infrastructure:** Docker, home server configuration
 - **Technical Support:** Hardware and software troubleshooting, issue triage, escalation, technical documentation
 - **Automation & Scripting:** Foundational Python, Google Sheets automation
